@@ -124,7 +124,7 @@ NAO_FAZ_TITULO = "O que esta ferramenta não faz"
 NAO_FAZ = [
     "Não confirma fraude. Ela só indica sinais para uma pessoa revisar.",
     "Não encontra edições feitas à mão ou com texto novo que não repete trechos.",
-    "Funciona melhor em recibos digitalizados parecidos com os do conjunto de teste.",
+    "Foi validada apenas em recibos digitalizados parecidos com os do conjunto Find it again!.",
 ]
 RODAPE = "Projeto da disciplina de Processamento Digital de Imagens (UFPB)."
 

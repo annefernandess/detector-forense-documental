@@ -27,7 +27,7 @@ COPY_MOVE_FLOOR = 0.8  # pico registrado quando nenhum par de componentes passa 
 
 def _text_mask(gray: np.ndarray) -> np.ndarray:
     """Máscara de Otsu do texto (escuro sobre claro), calculada sobre `load_gray`.
-    Otsu não aparece nos slides; a limiarização aparece nos slides 132, 179, 185 e 231."""
+    Otsu não aparece nos slides; a limiarização aparece nos slides 179, 185 e 237-240."""
     _, mask = cv2.threshold(gray.astype(np.uint8), 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
     if np.count_nonzero(mask) > mask.size / 2:
         mask = cv2.bitwise_not(mask)

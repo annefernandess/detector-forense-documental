@@ -3,7 +3,7 @@ Caixas automáticas de região suspeita a partir do mapa de ELA (sem amplificaç
 níveis de cinza). Nenhuma anotação é usada. O mapa vai para largura de 1000 px (a mesma escala da
 busca cega de copy-move), é suavizado com filtro gaussiano (slides 201-207) e limiarizado por um
 percentil da própria imagem; as caixas são os componentes conexos que sobram. Não usa
-morfologia (erosão e dilatação não fazem parte da disciplina).
+morfologia. O módulo foi retirado da interface (resultado negativo; ver README).
 """
 
 from __future__ import annotations

@@ -1,4 +1,5 @@
-"""Desenho das regiões automáticas de ELA na interface (caixas numeradas, sem anotações)."""
+"""Desenho das regiões automáticas de ELA (caixas numeradas, sem anotações). Não é usado pela interface
+atual: as caixas automáticas foram retiradas por ficarem perto do acaso (ver app/README.md)."""
 
 from __future__ import annotations
 

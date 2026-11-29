@@ -40,8 +40,8 @@ def compute_ela(
 
     Parâmetros:
         image_path: caminho da imagem a analisar
-        quality: qualidade de recompressão JPEG usada como referência (testar
-                 valores entre 70-95 e ver qual separa melhor autêntico/adulterado)
+        quality: qualidade de recompressão JPEG usada como referência (padrão 90;
+                 a influência da qualidade é verificada no notebook 01)
         amplification: fator que multiplica a diferença bruta antes do clip
                        em [0, 255]. Só afeta o mapa, não o score.
         grayscale: se True, faz a análise só na luminância (modo 'L'). Se False

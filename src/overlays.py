@@ -16,7 +16,7 @@ AZUL, LARANJA, AMARELO, VERMELHO = (31, 119, 255), (255, 140, 0), (255, 220, 0),
 
 LEGENDAS = {
     "original": "imagem sem sobreposição, como referência",
-    "ela": "amarelo e vermelho = maior diferença de compressão; sem cor = diferença baixa (escala ajustada a cada imagem: compara partes da mesma página)",
+    "ela": "amarelo e laranja = maior diferença de compressão; sem cor = diferença baixa (escala ajustada a cada imagem: compara partes da mesma página)",
     "ghost": ("cor = qualidade JPEG de menor erro no bloco (azul 50, laranja 55, verde 60, vermelho 65, "
               "roxo 70, marrom 75, rosa 80, cinza 85, oliva 90); blocos sem texto ficam sem cor"),
     "copy_move": "azul e laranja = os dois trechos de um possível par; amarelo = linha que liga o par",

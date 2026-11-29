@@ -1,17 +1,11 @@
 """
 Loader do dataset "Find it again!" (ICDAR 2023).
 
-IMPORTANTE: ao extrair o dataset baixado, confira o README original dele
-pra ver exatamente como as imagens e anotações estão organizadas
-(pode não bater 100% com o que está assumido aqui — ajuste conforme necessário).
-
-Objetivo deste módulo: dado o caminho da pasta do dataset, retornar uma lista
-de exemplos, cada um com:
+Dado o caminho da pasta do dataset, retorna uma lista de exemplos, cada um com:
     - caminho da imagem
-    - label (autêntico / adulterado)
-    - metadados da adulteração, se houver (tipo, região) -- útil pra discussão
-      dos resultados depois (ex: "o pipeline detecta bem adulteração de valor,
-      mas erra em adulteração de assinatura")
+    - rótulo (autêntico / adulterado), da coluna `forged`
+    - metadados da adulteração, se houver (tipos e regiões anotadas), usados só
+      na avaliação e na análise dos resultados
 
 Formato real (conferido no dataset extraído):
     - {root}/{split}.txt: CSV com cabeçalho
@@ -230,17 +224,6 @@ def load_dataset(dataset_root: str, split: str, return_diagnostics: bool = False
     if return_diagnostics:
         return samples, mismatches, ambiguous_regions
     return samples
-
-
-def load_pt_test_set(folder: str) -> list[DocumentSample]:
-    """
-    Loader do mini-conjunto próprio em português (fim de semana 2).
-    Sugestão de organização:
-        pt_test_set/
-            authentic/doc1.jpg, doc2.jpg, ...
-            tampered/doc1.jpg, doc2.jpg, ...
-    """
-    raise NotImplementedError
 
 
 if __name__ == "__main__":
