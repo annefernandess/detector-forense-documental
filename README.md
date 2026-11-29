@@ -70,7 +70,7 @@ Os scripts em `notebooks/` registram etapas de execução única; cada um grava 
 | `calibracao_candidato.py` | tentativa de calibração por faixas (interrompida pela regra de monotonicidade) |
 | `referencia_percentil_candidato.py` | previsões de referência da posição mostrada na interface |
 
-Os JSON em `results/` que citam "notebook 07" e "notebook 08" se referem aos notebooks 05 e 06, renomeados depois de gerados.
+Os JSON `results/ajuste_final.json` e `results/grade_ajuste.json` citam "notebook 07"; trata-se do notebook 05, renomeado depois de os arquivos serem gerados.
 
 ## Instalação
 
@@ -87,7 +87,7 @@ pip install -r requirements.txt
 Nada em `data/` vai para o Git.
 
 - **Find it again!** (ICDAR 2023): baixar `findit2.zip` em <http://l3i-share.univ-lr.fr/2023Finditagain/index.html> e extrair em `data/findit2/` (pastas `train/`, `val/`, `test/` e os CSV de anotações). Necessário para os notebooks 00 a 04 e 07 a 10.
-- **CORD v2** (Hugging Face), parquet em `data/cord/data/`: necessário para os notebooks 05 e 06. As imagens são extraídas com `extrair_parquets` de `src/conjunto_sintetico.py` para `data/cord/imagens/` (validation e test) e `data/cord/treino/` (train).
+- **CORD v2** (Hugging Face), parquet em `data/cord/data/`: necessário para os notebooks 05, 06 e 07. As imagens são extraídas com `extrair_parquets` de `src/conjunto_sintetico.py` para `data/cord/imagens/` (validation e test) e `data/cord/treino/` (train). O conjunto sintético `data/cord_sintetico/` é montado no notebook 05; o de desenvolvimento, `data/cord_sintetico_dev/` (usado nos notebooks 06 e 07), é montado com `montar_desenvolvimento` do mesmo módulo, a partir de `data/cord/treino/`.
 - `data/variante_sroie_kaggle/` guarda uma variante do SROIE baixada do Kaggle. Foi só inspecionada e não entra em nenhum resultado.
 
 ## Como rodar
