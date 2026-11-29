@@ -6,6 +6,8 @@ BATISTA, Leonardo Vidal. **Processamento digital de imagens**. João Pessoa: Uni
 
 BRADSKI, Gary. The OpenCV library. **Dr. Dobb's Journal of Software Tools**, [*s. l.*], v. 25, n. 11, p. 120-125, 2000.
 
+BROWN, Lawrence D.; CAI, T. Tony; DASGUPTA, Anirban. Interval estimation for a binomial proportion. **Statistical Science**, [*s. l.*], v. 16, n. 2, p. 101-133, 2001. DOI: 10.1214/ss/1009213286.
+
 CAWLEY, Gavin C.; TALBOT, Nicola L. C. On over-fitting in model selection and subsequent selection bias in performance evaluation. **Journal of Machine Learning Research**, [*s. l.*], v. 11, p. 2079-2107, 2010.
 
 EFRON, Bradley; TIBSHIRANI, Robert J. **An introduction to the bootstrap**. New York: Chapman & Hall, 1993.
@@ -20,7 +22,7 @@ HANLEY, James A.; MCNEIL, Barbara J. The meaning and use of the area under a rec
 
 HUANG, Zheng *et al*. ICDAR2019 competition on scanned receipt OCR and information extraction. *In*: INTERNATIONAL CONFERENCE ON DOCUMENT ANALYSIS AND RECOGNITION, 15., 2019, Sydney. **Proceedings** [...]. Piscataway: IEEE, 2019. p. 1516-1520. DOI: 10.1109/ICDAR.2019.00244.
 
-KRAWETZ, Neal. A picture's worth: digital image analysis and forensics. *In*: BLACK HAT BRIEFINGS, 2007, Las Vegas. **Proceedings** [...]. Las Vegas: Hacker Factor Solutions, 2007.
+KRAWETZ, Neal. A picture's worth: digital image analysis and forensics. *In*: BLACK HAT BRIEFINGS, 2007, Las Vegas. **Proceedings** [...]. Las Vegas: Black Hat, 2007. Disponível em: https://www.blackhat.com/presentations/bh-usa-07/Krawetz/Whitepaper/bh-usa-07-krawetz-WP.pdf. Acesso em: 29 nov. 2026.
 
 LEYS, Christophe *et al*. Detecting outliers: do not use standard deviation around the mean, use absolute deviation around the median. **Journal of Experimental Social Psychology**, [*s. l.*], v. 49, n. 4, p. 764-766, 2013.
 

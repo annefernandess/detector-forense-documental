@@ -134,7 +134,7 @@ python tests/test_regioes.py
 - **Conjunto sintético de copy-move.** As adulterações do CORD são colagens exatas de uma caixa de texto, geradas por programa (`src/gerar_copy_move_sintetico.py`, congelado em `results/gerador_congelado.json`). São o caso mais fácil para um método de correlação e não representam edições feitas por pessoas. Dez das 200 notas (fotos de fundo escuro) saíram das duas classes porque o gerador não achou caixa.
 - **Uso duplo dos dados de avaliação.** O conjunto `data/cord_sintetico/` foi usado duas vezes: no notebook 05 e na avaliação final do notebook 06.
 - **Viés do dataset.** No *Find it again!*, as imagens adulteradas tendem a estar em RGBA e as autênticas não. Todas as técnicas analisam tons de cinza para não usar esse sinal.
-- **Domínio.** Resultados valem para recibos digitalizados parecidos com os do SROIE e do CORD.
+- **Domínio.** Os resultados valem para recibos digitalizados parecidos com os do SROIE, base do *Find it again!*. No CORD sintético, o v2 ficou perto do acaso, e o classificador final não foi avaliado.
 - A ferramenta é apoio à triagem. Não é prova pericial.
 
 ## Referências
