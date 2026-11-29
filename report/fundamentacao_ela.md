@@ -26,8 +26,8 @@ com C(0) = 1/√2 e C(k) = 1 para k > 0.
 ```
 
 A DCT em si é inversível (sem perda): ela apenas reescreve o bloco como uma
-combinação de 64 funções-base cossenoidais. O coeficiente F(0, 0) (DC) é a
-média do bloco, e os coeficientes com (u, v) maiores representam
+combinação de 64 funções-base cossenoidais. O coeficiente F(0, 0) (DC) é
+proporcional à média do bloco (8 vezes a média, nessa normalização), e os coeficientes com (u, v) maiores representam
 frequências espaciais cada vez mais altas (bordas e texturas finas).
 Em imagens naturais, a energia fica concentrada nas baixas frequências.
 
@@ -107,5 +107,6 @@ Páginas de `material/PDI2026.2.pdf`, conferidas por busca no texto do PDF:
 - **Formatos:** JPEG descrito como formato com perda (slide 157) e PNG como
   formato sem perda (slide 158).
 - **Fora do material:** as tabelas de quantização do JPEG, o espaço YCbCr com
-  subamostragem de crominância, o percentil e o intervalo de confiança não
-  aparecem nos slides. Esses pontos precisam de outra fonte no relatório.
+  subamostragem de crominância e o intervalo de confiança não aparecem nos
+  slides. No relatório, o JPEG é citado de Wallace (1992) e o intervalo de
+  Wilson, de Wilson (1927) e Brown, Cai e DasGupta (2001).

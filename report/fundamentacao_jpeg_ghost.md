@@ -37,12 +37,14 @@ Considera-se um coeficiente c1 que já foi quantizado com passo Δ1 (ou seja,
 c1 = k · Δ1 para algum inteiro k). Recomprime-se com passo Δ2 e mede-se a
 diferença ao quadrado. Farid mostra que esse erro:
 
-- é **zero** quando Δ2 = Δ1: c1 já é múltiplo de Δ1, então re-quantizar com o
-  mesmo passo não muda nada (a imagem "convergiu" para aquela grade);
+- é **mínimo** (zero, no modelo ideal) quando Δ2 = Δ1: c1 já é múltiplo de Δ1,
+  então re-quantizar com o mesmo passo não muda nada (a imagem "convergiu"
+  para aquela grade);
 - **cresce** de forma geral conforme Δ2 aumenta (passos maiores descartam
   mais informação);
-- mas tem **mínimos locais** em Δ2 = Δ1 e nos divisores de Δ1, mesmo quando o
-  erro "de fundo" é maior.
+- quando o coeficiente foi quantizado duas vezes, primeiro com Δ0 e depois
+  com Δ1, a curva ganha um **mínimo local** também em Δ0. Esse segundo mínimo
+  é o fantasma.
 
 O passo Δ não é o fator de qualidade q: no JPEG, q (1 a 100) escala a tabela
 inteira, e qualidade menor significa passos maiores. Em termos de fator de

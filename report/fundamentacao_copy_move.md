@@ -49,8 +49,8 @@ implementação, essas posições recebem −1, para nunca serem escolhidas como
 máximo.
 
 A correlação **não** normalizada (produto interno, slide 273) não serve para
-este fim: ela cresce com o brilho e o contraste da janela (slide 284), e o
-máximo tenderia a cair nas regiões mais escuras, e não nas mais semelhantes.
+este fim: ela cresce com o brilho e o contraste da janela (no slide 284, dobrar
+o sinal dobra a resposta), e o máximo tenderia a cair nas regiões mais escuras, e não nas mais semelhantes.
 
 ### 3. Aplicação ao copy-move
 
@@ -106,5 +106,5 @@ Páginas de `material/PDI2026.2.pdf`, conferidas por busca no texto do PDF:
   267-270, incluindo o caso indefinido (NaN) e a invariância a ganho.
 - **Filtro casado:** slides 270-272.
 - **Correlação não normalizada:** slides 273-284.
-- **Fora do material:** o índice de Youden não aparece nos slides e precisa de
-  outra fonte no relatório (Youden, 1950).
+- **Fora do material:** o índice de Youden não aparece nos slides; no relatório,
+  é citado de Youden (1950).
