@@ -1,4 +1,4 @@
-"""Testes com assert para o alinhamento de linha de base. Rodar: python tests/test_features_v3.py"""
+"""Testes com assert para o alinhamento de linha de base. Rodar na raiz: python notebooks/arquivo/código_v3/test_features_v3.py"""
 
 import sys
 from pathlib import Path
